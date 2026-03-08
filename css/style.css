@@ -1,0 +1,142 @@
+/* Freedom Chiropractic - Full Stylesheet
+   SuperDesign Reference: Professional Healthcare/Wellness Service template
+   Built: 2026 */
+
+/* Additional styles not in critical inline CSS */
+
+/* Smooth font loading fallback */
+body {
+  font-display: swap;
+}
+
+/* Enhanced nav underline for active sections */
+.nav-links a.active {
+  color: var(--primary);
+}
+
+/* Hero image overlay refinements */
+.hero-bg {
+  will-change: transform;
+  transform: scale(1.02);
+  transition: transform 8s ease-out;
+}
+.hero-bg.loaded {
+  transform: scale(1);
+}
+
+/* Service card icon refinements */
+.service-card:hover .service-icon {
+  transform: scale(1.08);
+  transition: transform 0.3s ease;
+}
+
+/* Pricing grid inside hours section spacing */
+.pricing-grid + .pricing-grid {
+  margin-top: 0;
+}
+
+/* Form focus styles */
+.form-group input:focus-visible,
+.form-group textarea:focus-visible,
+.form-group select:focus-visible {
+  outline: 2px solid rgba(126, 207, 196, 0.7);
+  outline-offset: 2px;
+}
+
+/* Mobile nav transition */
+.mobile-nav {
+  transition: opacity 0.2s ease;
+  opacity: 0;
+}
+.mobile-nav.open {
+  opacity: 1;
+}
+
+/* Button focus visible states for accessibility */
+.btn-primary:focus-visible,
+.btn-secondary:focus-visible,
+.btn-submit:focus-visible {
+  outline: 3px solid rgba(255, 255, 255, 0.8);
+  outline-offset: 3px;
+}
+
+/* Skip to main content link for accessibility */
+.skip-link {
+  position: absolute;
+  top: -50px;
+  left: 16px;
+  background: var(--primary);
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 0 0 8px 8px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  z-index: 10000;
+  transition: top 0.2s;
+}
+.skip-link:focus {
+  top: 0;
+}
+
+/* Blockquote refined */
+.why-quote {
+  border-left: 4px solid #7ecfc4;
+  padding-left: 28px;
+  font-size: 1.05rem;
+  color: rgba(255,255,255,.88);
+  font-style: italic;
+  line-height: 1.9;
+  max-width: 800px;
+  margin: 32px auto 0;
+  text-align: left;
+}
+
+/* Hours table row hover */
+.hours-table tr:hover td {
+  background: rgba(30, 77, 123, 0.04);
+}
+
+/* Contact section link color override */
+.contact-section a {
+  color: #7ecfc4;
+}
+.contact-section a:hover {
+  color: #b2e8e0;
+}
+
+/* Footer link refinements */
+footer a {
+  color: rgba(255, 255, 255, 0.65);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+footer a:hover {
+  color: #fff;
+}
+
+/* Responsive table on mobile */
+@media (max-width: 480px) {
+  .hours-table td:first-child {
+    width: 90px;
+    font-size: 0.85rem;
+  }
+  .hours-table td:last-child {
+    font-size: 0.85rem;
+  }
+  .service-card {
+    padding: 24px;
+  }
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+/* Print styles */
+@media print {
+  nav, .hero-overlay, .hero-bg, .hamburger, .mobile-nav { display: none; }
+  body { color: #000; }
+  .hero { min-height: auto; padding: 40px 24px; background: #f0f4f8; }
+  .hero h1 { color: #000; }
+}

@@ -1,0 +1,60 @@
+{
+  "business_name": "Freedom Chiropractic",
+  "doctor": "Dr. Dan Kempff",
+  "phone": "(949) 349-0160",
+  "email": "freedomchiropracticln@gmail.com",
+  "address": "Aliso Viejo, CA 92656",
+  "website_original": "https://www.befreechiropractic.com/",
+  "tagline": "Free of Interference",
+  "cta": "Are you living well? We can help!",
+  "hours": {
+    "Monday": "9:00am – 11:00am / 3:00pm – 5:30pm",
+    "Tuesday": "3:00pm – 5:30pm (closed in AM)",
+    "Wednesday": "9:00am – 11:00am / 3:00pm – 5:30pm",
+    "Thursday": "9:00am – 11:00am / 3:00pm – 5:30pm",
+    "Friday": "9:00am – 11:30am (closed in PM)",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "services": [
+    "Family Chiropractic Wellness Care",
+    "Prenatal Care (Webster Technique Certified)",
+    "Pediatric Chiropractic Care",
+    "Personal Injury Cases / Motor Vehicle Collisions",
+    "Full Spine Adjustment"
+  ],
+  "about": {
+    "welcome": "Hi! Welcome to Freedom Chiropractic: serving the communities of Aliso Viejo, Laguna Niguel, Laguna Hills, Mission Viejo, Laguna Beach and other surrounding communities of South Orange County.",
+    "specialty": "We are a neurologic focused family wellness practice specializing in Prenatal and Pediatrics. Dr. Dan is certified in the Webster Technique.",
+    "network": "Our practice is also a member of Pediatric Experience, which is a national network of neuro-focused chiropractors specifically trained in helping kids with neurologic related issues.",
+    "personal_injury": "We are also very experienced with personal injury cases; such as motor vehicle collisions.",
+    "vision": "At Freedom Chiropractic, we make things as easy and convenient as possible to enhance your experience in our office. Our vision is to create a healthier, drug-free community through routine family chiropractic wellness care.",
+    "insurance": "Freedom Chiropractic accepts most PPO insurance plans and also offers affordable cash rates that are half the national average for a full spine adjustment and extremities if needed.",
+    "appointments": "Our office accepts both appointments and walk-ins. Appointments can even be blocked out 2 months at a time so you can reserve your favorite time slot and know you'll never have to wait for more than one person ahead of you."
+  },
+  "pricing": {
+    "prompt_pay": "Discounted prompt pay rate available",
+    "packages": "Pre-paid packages of 12 visits that never expire",
+    "insurance": "Insurance and Personal Injury rates may vary based on your plan. Please call and one of our team members will help you decide which option is best for you.",
+    "new_patient": "New patient visit includes detailed history, non-invasive neurospinal scan, chiropractic exam and full adjustment."
+  },
+  "why_chiro_quote": "According to the World Health Organization: 'Health is a state of complete physical, mental and social well-being and not merely the absence of disease or infirmity.' Pain and other signs or symptoms are a form of communication your body uses to tell you that something is not right. They are not to be ignored or suppressed, but listened to in order to find their cause. Chiropractic wellness care addresses the cause of dis-ease so the body is truly able to heal.",
+  "credentials": [
+    "Webster Technique Certified",
+    "Pediatric Experience Network Member"
+  ],
+  "service_area": ["Aliso Viejo", "Laguna Niguel", "Laguna Hills", "Mission Viejo", "Laguna Beach", "South Orange County"],
+  "social_links": {},
+  "testimonials": [],
+  "brand_colors": {
+    "primary": "#2C5F8A",
+    "secondary": "#4A9B7F",
+    "accent": "#F5F0EB"
+  },
+  "images_downloaded": [
+    "assets/images/hero.webp",
+    "assets/images/logo.webp",
+    "assets/images/about.webp",
+    "assets/favicon.ico"
+  ]
+}
